@@ -36,3 +36,18 @@ This repository shows how I plan, design, execute and report software testing. I
     npm install
     npx cypress open    # interactive
     npx cypress run     # headless
+
+## Featured project: UI QA Agent (private)
+
+An AI-assisted front-end testing tool I built. It compares a live web page with its Figma or Adobe XD design and automatically tests it, then produces an HTML report and ready-to-import manual test cases.
+
+- **Design vs page:** pixel diff plus layer-by-layer checks of alignment, colours, fonts, sizes and text (spelling)
+- **Clicks and links:** covered or unlabelled buttons, small click targets, dead and broken links, broken images
+- **Forms:** required fields, boundary value analysis, email/phone/postcode regex, requirement rules
+- **Security:** password masking and weak-password checks, GET/HTTP password forms, basic XSS
+- **Accessibility:** WCAG 2.1 AA scan
+- **AI review:** Claude reviews the screenshots and writes developer-ready bug reports
+
+Built with Node.js, Playwright, pixelmatch, axe-core and the Claude API. On its demo page it finds all 7 planted bugs.
+
+**The source code is private.** For a live demo, a licence or collaboration, [contact me on LinkedIn](https://www.linkedin.com/in/raja-muhammad-adil-519227341).
