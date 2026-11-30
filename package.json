@@ -1,0 +1,12 @@
+{
+  "name": "qa-portfolio",
+  "version": "1.0.0",
+  "description": "QA portfolio with Cypress UI tests against a public demo shop",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
